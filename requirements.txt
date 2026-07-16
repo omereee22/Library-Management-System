@@ -1,0 +1,11 @@
+# Ye project sirf Python ki built-in libraries use karta hai
+# (sqlite3, json, pickle) - isliye koi external package install
+# karne ki zarurat nahi hai.
+#
+# Agar tumhe apna venv banana ho to ye commands use karo (apne
+# local computer / terminal par, Colab mein zarurat nahi):
+#
+#   python -m venv venv
+#   source venv/bin/activate      (Linux/Mac)
+#   venv\Scripts\activate         (Windows)
+#   pip install -r requirements.txt
